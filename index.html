@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentNow - Rental Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to RentNow</h1>
+        <nav>
+            <ul>
+                <li><a href="#cars">Cars</a></li>
+                <li><a href="#houses">Houses</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="cars">
+            <h2>Available Cars</h2>
+            <div class="car-card">
+                <h3>Car Model A</h3>
+                <p>Price: $50/day</p>
+                <button class="rent-button">Rent Now</button>
+            </div>
+            <div class="car-card">
+                <h3>Car Model B</h3>
+                <p>Price: $40/day</p>
+                <button class="rent-button">Rent Now</button>
+            </div>
+        </section>
+        <section id="houses">
+            <h2>Available Houses</h2>
+            <div class="house-card">
+                <h3>House Model A</h3>
+                <p>Price: $120/night</p>
+                <button class="rent-button">Rent Now</button>
+            </div>
+            <div class="house-card">
+                <h3>House Model B</h3>
+                <p>Price: $100/night</p>
+                <button class="rent-button">Rent Now</button>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 RentNow. All rights reserved.</p>
+    </footer>
+</body>
+</html>
